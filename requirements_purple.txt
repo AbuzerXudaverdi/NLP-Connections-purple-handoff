@@ -1,0 +1,10 @@
+gensim
+nltk
+pandas
+scikit-learn
+joblib
+Levenshtein
+anthropic
+better-profanity
+prettytable
+tqdm
